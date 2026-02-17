@@ -2,23 +2,23 @@
 
 Iniciamos primeiro aprendendo como abrir o cmd e executar nossos primeiros comandos como:
 
-´´´bash
+```bash
 cd Windows
 cd ..
 cd .
 dir
-´´´
+```
 
 Também aprendemos a importancia de do PATH, que é a variável de ambiente resposável por disponibilizar para todos os arquivos dentro da pasta incluida no path, um atalho para encontrar os arquivos dentro do path adicionado dentro de qualquer pasta do sistema
 
 Mas ai sem problemas, entramos no google e procuramos pelo instaldor do python, que já faz isso por baixo dos panos
 
 Ai depois tu sabe:
-´´´bash
+```bash
 python --version
 
 where python
-´´´
+```
 
 Ai nós podemos utilizar o pip para instalar os pacotes do python
 
@@ -30,9 +30,9 @@ Não vou anotar tudo, mas ele mostra algumas diferenças, mostra o PATH, e insta
 
 para utilizar o editor de texto inbutido no terminal 
 
-´´´bash
+```bash
 nano meu_script.py
-´´´
+```
 
 Por fim, instalando em Linux
 
@@ -45,38 +45,38 @@ ELe também recomenda não baixar pelo apt, por não ser a versão mais pura e p
 E ai ele mostra como que ele instala o python utilizando o código fonte do python
 
 
-´´´bash
+```bash
 cd downloads
-´´´
+```
 Depois comando para descompactar o arquivo
 
-´´´bash
+```bash
 tar -xf Python-3.15.0.tar.xz
-´´´
+```
 Entrar na pasta descompactada
-´´´bash
+```bash
 cd python-3.15.0
-´´´
+```
 Ai tem o comando encontrado na página oficial da instalação do python, nãp peguei inteira por preguiça...
 
-´´´bash
+```bash
 sudo apt get install build-essential gdb lcov pkg-config \ 
     dosdinaosdiapsda
     doasodinasodna
-´´´
+```
 
 Ai tem mais alguns comandos especias.
 
 Por fim, utilizar o sudo make altinstall para que o comando python3 continue invocando o python do sistema operacional e para executar o python correto python3.versao_instalada
 
 
-´´´bash
+```bash
 sudo apt install python3
-´´´
+```
 
-´´´bash
+```bash
 python3 --version
-´´´
+```
 
 ALem do instalador oficial...
 
@@ -87,5 +87,5 @@ O Anaconda é uma distribuição de python, criada especificamente para utilizar
 Através do Ananconda podemos conseguir acessar o R e outras ferramentas como o conda
 
 é recomendado não adicionar o Anaconda ao Path do ambiente, já que é recomendado instalar e rodar o python pelo navagador do Anaconda, que abre o terminal e gerencia os pacotes, para não ter interferência com outras versões do python dentro do sistema
-´´´bash
-´´´
+```bash
+```

@@ -21,39 +21,39 @@ Eu prefiro usar o uv
 
 primeiro verificamos oque tem instalado no pip global
 
-´´´bash
+```bash
 pip list
-´´´
+```
 Depois aprendemos como inicializar o venv
 
-´´´bash
+```bash
 pithon -m venv nome_do_venv
-´´´
+```
 Ativar venv
 
-´´´bash
+```bash
 nome_do_venv\Scripts\activate
-´´´
+```
 
 AI nós vemos o nome do ambiente antes do path no terminal
 
 
-´´´bash
+```bash
 
-´´´
+```
 Desativar venv
 
-´´´bash
+```bash
 deactivate
-´´´
+```
 
 Dica utilizar o pip freeze e copiar o nome das dependencias para um arquivo chamado requirements.txt
 
 pip freeze > requirements.txt
 
-´´´bash
+```bash
 pip install -r requirements.txt
-´´´
+```
 
 
 ---
